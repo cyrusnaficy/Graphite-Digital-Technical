@@ -1,0 +1,28 @@
+{
+  "name": "graphite-digital-traffic-api",
+  "version": "1.0.0",
+  "description": "Google Maps Traffic API integration for ride optimization",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node examples/traffic-example.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "keywords": [
+    "google-maps",
+    "traffic",
+    "api",
+    "nodejs",
+    "ride-optimization"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
